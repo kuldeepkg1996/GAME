@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FortStrike crosshair emblem (matches the in-app splash). 108dp canvas for the Android 12+ splash icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- outer cyan ring -->
+    <path
+        android:pathData="M54,30a24,24 0 1,0 0.01,0z"
+        android:strokeColor="#7FF3FF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000" />
+    <!-- inner pink ring -->
+    <path
+        android:pathData="M54,46a8,8 0 1,0 0.01,0z"
+        android:strokeColor="#FF4D8A"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000" />
+    <!-- crosshair ticks -->
+    <path
+        android:pathData="M52.5,24h3v11h-3z M52.5,73h3v11h-3z M24,52.5h11v3h-11z M73,52.5h11v3h-11z"
+        android:fillColor="#7FF3FF" />
+</vector>

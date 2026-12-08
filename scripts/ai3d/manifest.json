@@ -1,0 +1,11 @@
+{
+  "_doc": "Per-vehicle settings for the TripoSR image-to-3D pipeline (see scripts/ai3d/README.md). input = photo (or crop of it) fed to TripoSR; turn = forward-axis quarter turns chosen by comparing previews; crop = fractional box (l,t,r,b) applied to the photo first.",
+  "bmw_m4":        { "turn": 2, "faces": 24000 },
+  "audi_r8":       { "turn": 2, "faces": 24000 },
+  "porsche_911ts": { "turn": 0, "faces": 24000 },
+  "amg_gt_bs":     { "turn": 2, "faces": 24000 },
+  "bmw_s1000rr":   { "turn": 2, "faces": 16000, "crop": [0.33, 0.09, 0.99, 0.86], "mcResolution": 320, "foregroundRatio": 0.9 },
+  "ducati_v4s":    { "turn": 2, "faces": 16000, "crop": [0.0, 0.02, 0.97, 0.95], "mcResolution": 320, "foregroundRatio": 0.9 },
+  "kawasaki_h2":   { "turn": 0, "faces": 16000, "crop": [0.06, 0.0, 0.9, 0.86], "mcResolution": 320, "foregroundRatio": 0.9 },
+  "yamaha_r1":     { "turn": 0, "faces": 16000, "crop": [0.12, 0.0, 0.88, 0.93], "mcResolution": 320, "foregroundRatio": 0.9 }
+}
